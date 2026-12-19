@@ -9,8 +9,9 @@ g++ -std=c++17 file.cpp
 ```
 
 ## Progress
-- **GeeksforGeeks C++ Track:** 12 / 112 solved
+- **GeeksforGeeks C++ Track:** 17 / 112 solved
   - Input Output: 10 / 10
+  - Data Types: 5 / 5
   - Conditional Statements: 1 / 8
   - Loops: 1 / 7
 
