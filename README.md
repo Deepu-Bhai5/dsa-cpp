@@ -1,6 +1,9 @@
-# dsa-cpp
+# Data Structures & Algorithms in C++
 
-Progress tracking repo for learning Data Structures and Algorithms in C++.
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus)
+![GfG Progress](https://img.shields.io/badge/GfG_C%2B%2B_Track-17%2F112-2F8D46?style=flat-square)
+
+C++17 notes, reference snippets, and a progress log for Data Structures & Algorithms.
 
 ## Compile & Run
 ```bash
