@@ -1,6 +1,9 @@
-# dsa-cpp
+# Data Structures & Algorithms in C++
 
-Progress tracking repo for learning Data Structures and Algorithms in C++.
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus)
+![GfG Progress](https://img.shields.io/badge/GfG_C%2B%2B_Track-17%2F112-2F8D46?style=flat-square)
+
+C++17 notes, reference snippets, and a progress log for Data Structures & Algorithms.
 
 ## Compile & Run
 ```bash
@@ -9,8 +12,9 @@ g++ -std=c++17 file.cpp
 ```
 
 ## Progress
-- **GeeksforGeeks C++ Track:** 12 / 112 solved
+- **GeeksforGeeks C++ Track:** 17 / 112 solved
   - Input Output: 10 / 10
+  - Data Types: 5 / 5
   - Conditional Statements: 1 / 8
   - Loops: 1 / 7
 
