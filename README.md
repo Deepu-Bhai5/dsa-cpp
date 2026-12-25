@@ -1,7 +1,7 @@
 # C++17 Fundamentals & DSA
 
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus)
-![GfG Progress](https://img.shields.io/badge/GfG_C%2B%2B_Track-29%2F112-2F8D46?style=flat-square)
+![GfG Progress](https://img.shields.io/badge/GfG_C%2B%2B_Track-36%2F112-2F8D46?style=flat-square)
 
 Personal repository tracking my transition from C++17 fundamentals into Data Structures & Algorithms.
 
@@ -14,11 +14,11 @@ g++ -std=c++17 file.cpp
 ```
 
 ## Progress
-- **GeeksforGeeks C++ Track:** 29 / 112 solved
+- **GeeksforGeeks C++ Track:** 36 / 112 solved
   - Input Output: 10 / 10
   - Data Types: 5 / 5
   - Operators: 12 / 12
-  - Conditional Statements: 1 / 8
+  - Conditional Statements: 8 / 8
   - Loops: 1 / 7
 
 ## Organization
